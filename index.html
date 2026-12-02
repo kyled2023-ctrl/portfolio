@@ -29,8 +29,8 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <img src="assets/photo.jpg" alt="Photo of Kyle Dodson">
 <div>
 <h1>Kyle Dodson | Finance &amp; Business Analytics</h1>
-<p class="lede">Finance student building practical skills in analysis, forecasting, and data systems. After Miami I would like to work at a financial firm based in Northeast Ohio, where I will be able to gain experience and learn more.</p>
-<p class="meta"><p class="meta"><a href="mailto:dodsonks@miamioh.edu">dodsonks@miamioh.edu</a> &middot; <a href="https://kyled2023-ctrl.github.io/portfolio/">GitHub</a> &middot; <a href="www.linkedin.com/in/kyledodson3">LinkedIn</a></p>
+<p class="lede">Miami University finance student with a minor in business analytics and experience in financial advisor operations. I’m interested in financial analysis and reporting roles in Northeast Ohio.</p>
+<p class="meta"><a href="mailto:dodsonks@miamioh.edu">dodsonks@miamioh.edu</a> &middot; <a href="https://github.com/kyled2023-ctrl">GitHub</a> &middot; <a href="https://www.linkedin.com/in/kyledodson3">LinkedIn</a><br>
 <a href="resume.pdf">Resume (PDF)</a>
 </p>
 </div>
@@ -44,6 +44,7 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <h3>Finance &amp; Analysis</h3>
 <ul class="chips">
 <li>Financial modeling</li>
+<li>Advanced Excel</li>
 <li>DCF valuation</li>
 <li>Portfolio analysis</li>
 <li>Investment research</li>
@@ -54,6 +55,9 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <ul class="chips">
 <li>SQL</li>
 <li>RStudio</li>
+<li>R Markdown</li>
+<li>Data validation</li>
+<li>Descriptive statistics</li>
 <li>Regression</li>
 <li>Statistical analysis</li>
 <li>Data cleaning</li>
@@ -62,7 +66,6 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </ul>
 <h3>Tools</h3>
 <ul class="chips">
-<li>Advanced Excel</li>
 <li>Oracle SQL</li>
 <li>Morningstar</li>
 <li>DST Vision</li>
@@ -73,23 +76,21 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </section>
 <section>
 <h2>Projects</h2>
-<article>
-<h3>FYIC Client Challenge: TeramSmart Market Opportunity Analysis</h3>
-<p>I worked with a team to analyze market opportunities for TeramSmart. We used market research and SWOT analysis to develop data-driven recommendations for business expansion, showing my ability to connect research with a business decision.</p>
+<article id="berbera-maritime-finance-capstone">
+<h3>Port of Berbera Maritime Security and Financing</h3>
+<p class="meta">FIN 485 Senior Capstone</p>
+<p>My team developed a financing proposal to reduce shipping risk at the Port of Berbera and make port investment more attractive. We estimated capital and operating costs, proposed impact bonds and a share of port profits as funding sources, and tested how changes in port utilization and profit sharing would affect funding.</p>
+<p>Our model estimated $49 million in upfront capital across three phases. At a 30% profit share, increasing modeled port utilization from 30% to 60% doubled projected annual profit-share inflows from $1.98 million to $3.96 million, before any corridor fees.</p>
 <ul class="chips">
-<li>Market research</li>
-<li>SWOT analysis</li>
-<li>Business analysis</li>
-<li>Team collaboration</li>
-<li>Business recommendations</li>
+<li>Capital budgeting</li>
+<li>Impact financing</li>
+<li>Sensitivity analysis</li>
+<li>Risk assessment</li>
 </ul>
-<p class="meta">
-<a href="https://github.com/kyled2023-ctrl/portfolio/tree/main/projects/project-1" rel="noopener">Files</a>
-</p>
 </article>
 <article>
 <h3>Kroger Financial Statement Forecasting</h3>
-<p>I collaborated with a team to forecast Kroger’s financial performance through pro forma financial statements. The work included analyzing key financial ratios and applying valuation and forecasting techniques to project future growth.</p>
+<p>I worked with a team to forecast Kroger’s financial performance, compare its financial ratios with peers, and estimate the company’s value. We based our pro forma assumptions on three years of results to reduce the influence of pandemic-era outliers. The forecast used a 2.26% growth assumption.</p>
 <ul class="chips">
 <li>Financial forecasting</li>
 <li>Pro forma financial statements</li>
@@ -99,7 +100,33 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <li>Team collaboration</li>
 </ul>
 <p class="meta">
-<a href="https://github.com/kyled2023-ctrl/portfolio/tree/main/projects/project-2" rel="noopener">Files</a>
+<a href="projects/project-2/381-Final-Project.pdf">View Kroger analysis (PDF)</a>
+</p>
+</article>
+<article id="apple-financial-analysis">
+<h3>Apple Financial Statement Analysis</h3>
+<p class="meta">ACC 321 Team Project</p>
+<p>My team used Tableau to analyze Apple’s profitability, liquidity, leverage, and operating efficiency. We compared revenue with net income and visualized ratios including return on assets, current ratio, debt-to-equity, and inventory turnover.</p>
+<ul class="chips">
+<li>Financial statement analysis</li>
+<li>Ratio analysis</li>
+<li>Tableau</li>
+</ul>
+<p class="meta"><a href="projects/apple-financial-analysis/ACC321_Tableau_Team8.twb" download>Download Tableau workbook</a>. Opening it in Tableau requires the source Excel file, SP500_Financials (1).xlsx.</p>
+</article>
+<article id="nba-shooting-and-salary-caps">
+<h3>The Evolution of NBA Three-Point Shooting and Salary Caps</h3>
+<p>My ISA 401 team looked at 15 NBA regular seasons to see whether larger increases in the inflation-adjusted salary cap went along with larger increases in three-point attempts and makes per game. The patterns varied by year. In the season ending in 2017, the real cap and both shooting measures rose sharply. In 2026, the real cap rose while attempts and makes fell.</p>
+<p>I built the R Markdown validation notebook. I checked that the merged data had one row per season, matched the cleaned sources, and correctly calculated the inflation adjustment and year-over-year changes. I also produced summary tables and charts and flagged the shorter CPI coverage for 2026.</p>
+<ul class="chips">
+<li>R Markdown</li>
+<li>Data validation</li>
+<li>Descriptive statistics</li>
+<li>Data visualization</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/henrychen911/nba_market_analysis" rel="noopener">Team repository</a> &middot;
+<a href="https://public.tableau.com/app/profile/henry.chen3657/viz/NBA_Shooting_and_Salary_Caps/TheEvolutionofNBAThree-PointShootingandSalaryCaps_?publish=yes" rel="noopener">Tableau dashboard</a>
 </p>
 </article>
 <article>
@@ -116,6 +143,20 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </ul>
 <p class="meta">
 <a href="https://github.com/kyled2023-ctrl/portfolio/tree/main/projects/project-3" rel="noopener">Files</a>
+</p>
+</article>
+<article>
+<h3>FYIC Client Challenge: TeramSmart Market Opportunity Analysis</h3>
+<p>I worked with a team to analyze market opportunities for TeramSmart. We used market research and SWOT analysis to develop data-driven recommendations for business expansion, showing my ability to connect research with a business decision.</p>
+<ul class="chips">
+<li>Market research</li>
+<li>SWOT analysis</li>
+<li>Business analysis</li>
+<li>Team collaboration</li>
+<li>Business recommendations</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/kyled2023-ctrl/portfolio/tree/main/projects/project-1" rel="noopener">Files</a>
 </p>
 </article>
 </section>
